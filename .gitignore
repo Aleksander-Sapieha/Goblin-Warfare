@@ -1,0 +1,11 @@
+/out/
+/META-INF/
+/lib/
+/files/
+/bin/
+/.vscode/
+/server/
+*.class
+*.jar
+manifest.txt
+/.goblin/
