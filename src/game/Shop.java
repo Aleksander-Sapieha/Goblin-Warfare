@@ -1,3 +1,12 @@
+/*
+**     file: Goblin-Warfare/src/game/Shop.java
+**
+**     Creator: Aleksander Sapieha (sourceguy68@gmail.com)
+**
+**     Contributors:
+**     Aleksander Sapieha (sourceguy68@gmail.com)
+*/
+
 package game;
 
 public class Shop {

@@ -1,3 +1,12 @@
+/*
+**     file: Goblin-Warfare/src/game/Stats.java
+**
+**     Creator: Aleksander Sapieha (sourceguy68@gmail.com)
+**
+**     Contributors:
+**     Aleksander Sapieha (sourceguy68@gmail.com)
+*/
+
 package game;
 
 import java.io.Serializable;

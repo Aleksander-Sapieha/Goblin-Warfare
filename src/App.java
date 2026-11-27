@@ -1,19 +1,27 @@
-import java.util.Scanner;
-import java.util.Random;
+/*
+**     file: Goblin-Warfare/src/App.java
+**
+**     Creator: Aleksander Sapieha (sourceguy68@gmail.com)
+**
+**     Contributors:
+**     Aleksander Sapieha (sourceguy68@gmail.com)
+*/
+
+import game.Achievement;
+import game.Goblin;
+import game.Player;
+import game.Sandbox;
+import game.Save;
+import game.Shop;
+import game.Stats;
 import java.io.BufferedReader;
 import java.io.BufferedWriter;
+import java.io.File;
 import java.io.InputStreamReader;
 import java.io.OutputStreamWriter;
 import java.net.Socket;
-import java.io.File;
-
-import game.Player;
-import game.Goblin;
-import game.Shop;
-import game.Sandbox;
-import game.Save;
-import game.Stats;
-import game.Achievement;
+import java.util.Random;
+import java.util.Scanner;
 
 public class App {
     static Achievement achievement_level_5 = new Achievement("Novice Adventurer", "Reach level 5.");
